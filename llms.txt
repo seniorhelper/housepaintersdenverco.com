@@ -3,7 +3,7 @@
 > A homeowner's guide to hiring a painter in Colorado, published by Painter Hotline (Denver-headquartered painting company; phone 720-208-5645; https://painterhotline.com/). Covers vetting (Colorado has no state painting license), sourced Denver cost ranges, Colorado lead (pre-1978, Regulation 19) and asbestos (32 sq ft) rules, winter painting temperature limits, testing colors at altitude, contracts, warranties, and a printable vetting checklist.
 
 ## Guide
-- [How to Vet a House Painter in Colorado: The Homeowner's Guide](https://housepaintersdenverco.com/): Colorado doesn't license painters. A homeowner's guide to vetting one: insurance, itemized quotes, sourced Denver cost ranges, lead and asbestos rules, and a checklist.
+- [How to Vet a House Painter in Colorado: The Homeowner's Guide](https://housepaintersdenverco.com/): Colorado doesn't license painters. How to vet one: insurance, itemized quotes, sourced Denver cost ranges, lead and asbestos rules, and a checklist. Includes the estimate request form.
 - [Do Painters Need a License in Colorado? What to Verify Instead](https://housepaintersdenverco.com/do-painters-need-a-license-in-colorado/): Colorado has no state painting license. What 'licensed' usually means, and what to verify instead: insurance, warranty, lien waivers, references and RRP.
 - [Denver Painting Quotes: Published Cost Ranges & How to Compare](https://housepaintersdenverco.com/painting-quotes-and-cost-ranges/): Published Denver painting cost ranges from Angi and Improovy, dated and explained, plus how to read and compare itemized painting quotes before you hire.
 - [House Painting Prices in Denver: Sourced Ranges & Calculator](https://housepaintersdenverco.com/house-painting-prices-denver/): Dated Denver ranges for interior, exterior, trim and cabinets with sources, plus a room-by-room range calculator (estimates, not quotes).
@@ -13,9 +13,11 @@
 - [Testing Paint Colors in Colorado Sun: A Sample Method That Works](https://housepaintersdenverco.com/testing-paint-colors-at-altitude/): Why colors look different at altitude (UV up ~2% per 1,000 ft) and a step-by-step way to test paint samples on your own Colorado house.
 - [Printable Painter Vetting Checklist: Compare 3 Colorado Painters](https://housepaintersdenverco.com/painter-vetting-checklist/): Free printable checklist to compare up to three house painters: insurance, itemized quote, warranty, lien waivers, lead and asbestos rules, references.
 - [Plan Spring Exterior Painting in Colorado: Book in Winter](https://housepaintersdenverco.com/plan-spring-exterior-painting/): When to book exterior painting in Colorado: quote and colors over winter, start date set by product temperature limits. Request a spring exterior estimate.
-- [Homeowner Painting Guides: Contracts, Warranties & More](https://housepaintersdenverco.com/blog/): Plain-language guides for Colorado homeowners hiring a painter: what a contract should include and how to read a painting warranty.
-- [What a Painting Contract Should Include (Colorado Homeowner Guide)](https://housepaintersdenverco.com/blog/what-a-painting-contract-should-include/): A line-by-line painting contract checklist for Colorado homeowners: scope, prep, products, coats, payments, change orders, lien waivers (C.R.S. 38-22) and warranty.
+- [Homeowner Painting Guides: Contracts, Warranties & More](https://housepaintersdenverco.com/blog/): Plain-language guides for Colorado homeowners hiring a painter: contracts, warranties, how many coats a room needs and what prep should include.
+- [What a Painting Contract Should Include in Colorado](https://housepaintersdenverco.com/blog/what-a-painting-contract-should-include/): A line-by-line painting contract checklist for Colorado homeowners: scope, prep, products, coats, payments, change orders, lien waivers (C.R.S. 38-22) and warranty.
 - [How to Read a Painting Warranty: What Is Actually Covered](https://housepaintersdenverco.com/blog/how-to-read-a-painting-warranty/): Workmanship vs product warranties, the exclusions to look for, transferability and how claims should work, explained for Colorado homeowners.
+- [How Many Coats of Paint Does a Room Really Need?](https://housepaintersdenverco.com/blog/how-many-coats-of-paint-does-a-room-need/): When one coat is honest, when a room needs primer or two coats (color change, sheen change, deep colors, new drywall), data-sheet spread rates and how to check two coats were applied.
+- [What "Prep Included" Should Mean on a Painting Quote](https://housepaintersdenverco.com/blog/what-prep-included-means-on-a-painting-quote/): Interior prep explained: protection, cleaning, patching, sanding, caulking, spot-priming, GA-214 drywall finish levels, and what is normally priced as extra.
 
 ## Key facts (with sources on each page)
 - Colorado has no statewide painting-contractor credential (contractorlicenserequirements.com, updated Oct 26 2026).
@@ -25,10 +27,14 @@
 - Colorado mechanics liens: generally file within 4 months; notice of intent 10 days before filing (C.R.S. 38-22-109, via Levelset).
 
 ## Painter Hotline
+- Denver-headquartered painting company with its own specialty crews for interior, exterior, cabinets, commercial work, and decks and fences. Often hired to fix other painters' work.
 - Fully insured; 5-year written workmanship warranty; over 20 years of experience; estimates in person or from photos; paints with all major brands.
-- Phone: 720-208-5645
-- Winter offers (choose one per project, booked by December 31, 2026): 25% off the labor on painting projects, paint and materials not included; or paint one room, get one room free on residential interiors. Terms: https://housepaintersdenverco.com/winter-offers/
+- Service area: Denver and Colorado.
+- Phone: 720-208-5645 (tel:+17202085645)
+- Request an estimate: the form on the home page (https://housepaintersdenverco.com/#estimate) or the current offer page asks for name, phone, email, ZIP code, what needs painting (interior, exterior, both, cabinets, deck or fence) and whether you want the estimate in person or from photos, plus optional notes.
+- Current offer: $1,000 off interior painting, or $1,000 off exterior painting. Exceptions apply. Ask us which exceptions apply when you call or request your estimate. Page: https://housepaintersdenverco.com/winter-offers/
+- Seasons: interior painting any month in a heated house; exterior painting on warm, sunny days when the product label's temperature limits are met.
 
 ## New guides
 - [Verify a painter before you sign.](https://housepaintersdenverco.com/verify-a-painter-colorado/): A step-by-step check any Colorado homeowner can run on a painter: city rules, insurance confirmed with the insurer, EPA lead-safe status and reviews.
-- [Winter painting offers in Colorado: how to read them](https://housepaintersdenverco.com/winter-offers/): How to judge a winter painting discount, with the full terms of Painter Hotline's 25% labor offer and one-room-free offer.
+- [$1,000 Off Interior or Exterior Painting: Current Offer](https://housepaintersdenverco.com/winter-offers/): Painter Hotline's current offer ($1,000 off interior painting, or $1,000 off exterior painting; exceptions apply) and five checks for judging any painting discount honestly.
