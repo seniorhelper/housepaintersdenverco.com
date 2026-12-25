@@ -114,7 +114,7 @@
     dpr = Math.min(1.5, window.devicePixelRatio || 1); while (W * H * dpr * dpr > 2.6e6) { dpr *= 0.93; }
     cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); gl.viewport(0, 0, cv.width, cv.height);
     lamp.style.height = lh + "px"; plan(); bake();
-    tags.forEach(function (t, i) { var s = spots[i], up = i === 3 ? -(70 * K) : i === 0 ? 0 : (i === 1 ? 46 : 26) * K; t.style.left = s[0] + "px"; var b = i === 2, ty0 = s[1] + (i === 0 ? 118 * K : i === 3 ? 74 * K : up); if (b) { t.classList.add("over"); ty0 = s[1] - 24 * K - 32; } t.style.top = Math.min(ty0, wall - 34) + "px"; });
+    tags.forEach(function (t, i) { var s = spots[i], up = i === 3 ? -(70 * K) : i === 0 ? 0 : (i === 1 ? 46 : 26) * K; t.style.left = s[0] - (i === 0 && H < 540 && W < 860 ? 62 : 0) + "px"; var b = i === 2, ty0 = s[1] + (i === 0 ? 118 * K : i === 3 ? 74 * K : up); if (b) { t.classList.add("over"); ty0 = s[1] - 24 * K - 32; } t.style.top = Math.min(ty0, wall - 34) + "px"; });
     dirty = true;
   }
   function box() { var wide = W >= 860; return wide ? [x0 + 140, W - 112, lh * 0.38, wall - lh * 0.5] : [W * 0.36, W - 24, spots[3][1] + 4, wall - lh * 0.40]; }
